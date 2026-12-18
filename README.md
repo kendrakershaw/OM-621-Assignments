@@ -8,11 +8,23 @@ There are three main parts of this project. In Part I, I developed a clear busin
 
 In Part III, I created a Power BI dashboard that gives an overview of transportation cost and invoice delay, and forecasts transportation costs for the next 12 months. It includes interactive charts that allow the user to explore historical transportation costs and invoice delays across different transportation modes, origin regions, and business divisions. It also includes a 12-month forecast for total transportation cost so Dr. Bronner’s can gain visibility for budgeting for transportation costs for future months.
 
-## Dr. Bronner's Business Problem
+## Dr. Bronner's Business Problem (Part I)
 
 Dr. Bronner’s is facing a problem forecasting transportation costs that have been incurred before the invoice is received. The invoices often arrive weeks to months after the shipment is transported. This delay causes uncertainty in the future transportation budget. 
 
 We want the team to understand the gap between transportation costs that have already been incurred and transportation costs that have actually been invoiced. Right now, we understand the gap exists, but it is difficult to see and estimate the amount. By looking at shipment and invoice data, we can help the team better anticipate upcoming transportation costs and have a better understanding of upcoming budgeting decisions. 
 
 This project aims to provide the supply chain team with information that allows them to anticipate and plan for upcoming invoice costs, rather than being surprised and having a delayed reaction.  
+
+## Python Analysis: Transportation Costs and Invoice Delays (Part II)
+
+The python notebook shows the steps taken to explore transportation costs and invoice delays. I addressed the missing values by changing them to "missing", then I calculated invoice delay by finding the difference between shipping date and invoice date. Then I explored patterns in the transportation cost and invoice delay across different sites, regions, and transportation modes. This step was important because it helps us identify which information will be most helpful to include in the dashboard. 
+
+The invoice delay calculation is very important and was used in the majority of analysis. First, I converted both date columns to be datetime format then subtracted the shipping date from the invoice date. 
+
+`ship_data["shipping_date"] = pd.to_datetime(ship_data["shipping_date"])`\
+`ship_data["invoice_date"] = pd.to_datetime(ship_data["invoice_date"])`\
+`ship_data['invoice_delay'] = ship_data['invoice_date'] - ship_data['shipping_date']`\
+
+
 
