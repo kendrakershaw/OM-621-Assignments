@@ -1,10 +1,18 @@
 # Transportation Cost Analysis and Forecasting
-### Analysis of invoice delay and total transportation cost for Dr. Bronner's supply chain team
+### An analysis of invoice delay and total transportation cost for Dr. Bronner's supply chain team
 
-**Executive Summary** 
+## **Executive Summary** 
 Dr. Bronner’s, a large soap and personal care company in Vista, California, has hired me to help solve the challenge of planning and forecasting transportation costs with third-party logistics and transportation companies. This project uses historical shipment and invoice data to help Gero Leson, the Director of Supply Chain, at Dr. Bronner’s better understand transportation cost patterns and invoice delays. Currently, they face a problem where shipments are sent out and the cost has been incurred, but the invoices are delayed by weeks to months, so they do not have an accurate understanding of upcoming transportation costs.
 
 There are three main parts of this project. In Part I, I developed a clear business story and a storyboard. In Part II, I was supplied with additional shipment and invoice data. In the Python notebook, I cleaned and prepared the data so that we could identify patterns in the invoice delays and invoice amounts. In the exploration, I found that the invoice delay varied a lot by transportation mode, with the longest delays occurring in shipments transported via less than a container load, as well as a pattern in invoice amounts over time, where the total invoice amount typically would peak at the end of the year and drop drastically at the beginning of the year.
 
 In Part III, I created a Power BI dashboard that gives an overview of transportation cost and invoice delay, and forecasts transportation costs for the next 12 months. It includes interactive charts that allow the user to explore historical transportation costs and invoice delays across different transportation modes, origin regions, and business divisions. It also includes a 12-month forecast for total transportation cost so Dr. Bronner’s can gain visibility for budgeting for transportation costs for future months.
+
+## Dr. Bronner's Business Problem
+
+Dr. Bronner’s is facing a problem forecasting transportation costs that have been incurred before the invoice is received. The invoices often arrive weeks to months after the shipment is transported. This delay causes uncertainty in the future transportation budget. 
+
+We want the team to understand the gap between transportation costs that have already been incurred and transportation costs that have actually been invoiced. Right now, we understand the gap exists, but it is difficult to see and estimate the amount. By looking at shipment and invoice data, we can help the team better anticipate upcoming transportation costs and have a better understanding of upcoming budgeting decisions. 
+
+This project aims to provide the supply chain team with information that allows them to anticipate and plan for upcoming invoice costs, rather than being surprised and having a delayed reaction.  
 
