@@ -59,3 +59,8 @@ This page includes a 12-month forecast for Dr. Bronner's total transportation co
 
 [Click to view dashboard demo](https://csusm-my.sharepoint.com/:v:/r/personal/kersh006_csusm_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fkersh006%5Fcsusm%5Fedu%2FDocuments%2Fdashboard%5Fdemo%2Emp4&share=cQpmZ39mriMIR4NSpuxk0jA9EgUDFkG5qwUJgdQHwA03%2Dlt5dA)\
 [Click to download dashboard](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/pbi/final_dashboard.pbix)
+
+## Conclusion
+This project ties together story telling with data. Beginning with a clear business problem and plan, then data exploration, and from that identifying which findings are most important to present to the stakeholder. 
+
+Dr. Bronner's now has a dashboard that gives the user an overview of transportation costs and invoice delay and most importantly a forecast for invoice amount. The supply chain team now has more visibility of upcoming costs. 
