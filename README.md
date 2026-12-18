@@ -36,3 +36,7 @@ There was a lot of variation in invoice delay across transportation modes. Shipm
 This chart shows invoice amount over time. It shows increases in invoice delay as the end of the year approaches then a sudden drop at the beginning of the year. It also shows that full container load and less than container load has much higher average invoice amounts than the other transportation modes. These are very interesting patterns and can be explored further in the dashboard. 
 
 The python notebook helps us to identify these interesting patterns in invoice delay and amount across different transportation modes. The dashboard will give the stakeholder a way to interact with these findings. 
+
+## Interactive Power BI Dashboard
+
+
