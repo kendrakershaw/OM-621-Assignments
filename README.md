@@ -50,3 +50,4 @@ These pages give a quick overview of transportation cost and invoice delay. It c
 This page includes a 12-month forecast for Dr. Bronners total transportation costs. This gives the team an idea of how much the actual transportation cost would be if they are waiting on invoices that are delayed by weeks. If a shipments transported via less than container load has a very delayed invoice it is important that Dr. Bronner's is able to anticipate a high upcoming invoice. 
 
 [View the demo link]
+[CLICK TO VIEW dashboard link]
