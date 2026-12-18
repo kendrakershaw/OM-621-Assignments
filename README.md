@@ -27,11 +27,11 @@ The invoice delay calculation is very important and was used in the majority of 
 `ship_data['invoice_delay'] = ship_data['invoice_date'] - ship_data['shipping_date']`\
 
 
-[INSERT IMAGE HER 11 distrib delay by mode]
+![delay by mode](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/plots/11_distrib_delay_by_mode.png)
 
 There was a lot of variation in invoice delay across transportation modes. Shipments sent via less-than-container load had the longest median delay at about 8 weeks but ranged from 4 to 13 weeks. Understanding the transportation mode for shipments is important because it appears that there is a relationship between transportation mode and invoice delay. 
 
-[INSERT IMAGE Invoice amount over time]
+![invoice amount by mode](https://github.com/kendrakershaw/OM-621-Assignments/blob/main/plots/12_invoice_amount_over_time.png)
 
 This chart shows invoice amount over time. It shows increases in invoice delay as the end of the year approaches, then a sudden drop at the beginning of the year. It also shows that full container load and less-than-container load have much higher average invoice amounts than the other transportation modes. These are very interesting patterns and can be explored further in the dashboard. 
 
